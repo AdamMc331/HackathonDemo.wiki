@@ -1,0 +1,1 @@
+This is a walk through for writing the hackathon demo application in Java.
